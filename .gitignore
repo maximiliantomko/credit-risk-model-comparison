@@ -1,3 +1,10 @@
+# Kaggle credentials
+kaggle.json
+
+# Large datasets
+data/raw/
+data/processed/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
@@ -179,3 +186,22 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Editor settings
+.vscode/
+.idea/
+
+# Large simulation prediction files
+results/**/draws/
+results/**/*_predictions.csv
+results/**/*.npz
+
+# Loan-level financial data
+results/portfolio_analysis/test_financial_data.csv
+
+# Local archives and recordings
+*.zip
+
+# Original experiment outputs retained locally as backups
+results/simulation/
+results/temporal_robustness/

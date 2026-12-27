@@ -1,0 +1,15 @@
+\begin{tabular}{lll}
+\toprule
+Model family & Hyperparameter & Values \\
+\midrule
+Logistic Regression & C & 0.00001, 0.0001, 0.001, 0.01, 0.1, 1, 10, 100 \\
+Gradient Boosting & max\_leaf\_nodes & 7, 15, 31 \\
+ & learning\_rate & 0.03, 0.07, 0.1 \\
+ & l2\_regularization & 0, 1 \\
+ & min\_samples\_leaf & 20, 100 \\
+MLP & hidden\_layer\_sizes & (8,), (16,), (32,), (64,) \\
+ & alpha & 0.1, 1, 10 \\
+ & learning\_rate\_init & 0.0003, 0.001 \\
+ & Epochs & 5, 10, 25, 50, 100 \\
+\bottomrule
+\end{tabular}
